@@ -1,0 +1,84 @@
+/* src/components/Sidebar.css */
+
+.sidebar {
+  width: 250px;
+  background-color: #fff;
+  padding: 20px;
+  height: 100vh;
+  border-right: 1px solid #eee;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #c91f1f;
+  margin-bottom: 30px;
+}
+
+.sidebar-menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar-item {
+ 
+  padding: 12px 10px;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  border-radius: 6px;
+  color: #333;               /* ✅ Ensure visible text */
+  fill: #333;                /* ✅ For SVG icons */
+}
+
+
+.sidebar-item:hover,
+.sidebar-item.active {
+  background-color: #fff2f2;
+  color: #c91f1f;
+}
+
+
+.sidebar-submenu {
+  list-style: none;
+  padding-left: 20px;
+  margin: 0;
+}
+
+.sidebar-subitem {
+  padding: 8px 0 8px 26px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  color: #444;
+}
+
+.sidebar-subitem:hover {
+  color: #c91f1f;
+}
+
+.icon {
+  font-size: 14px;
+}
+.arrow {
+  margin-left: auto;
+  font-size: 12px;
+}
+.sidebar-item.active,
+.sidebar-subitem.active {
+  background-color: #f0f0f0;
+  font-weight: bold;
+  border-left: 3px solid #e63946;
+}
+
+.sidebar-item:hover,
+.sidebar-subitem:hover {
+  background-color: #f7f7f7;
+  cursor: pointer;
+}

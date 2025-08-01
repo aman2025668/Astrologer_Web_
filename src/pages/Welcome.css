@@ -1,0 +1,62 @@
+.welcome-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(to right, #fff1f1, #fdf2f2);
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.welcome-image {
+  width: 90%;
+  max-width: 800px;
+  height: 300px;
+  background: #e6e6e6;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.placeholder-icon {
+  font-size: 3rem;
+}
+
+.welcome-quote {
+  font-size: 1.2rem;
+  color: #b62d0f;
+  margin: 20px 0;
+  font-weight: 500;
+}
+
+.quote-mark {
+  font-size: 2rem;
+  color: #f85f06;
+  font-weight: bold;
+  margin: 0 5px;
+}
+
+.get-started-btn {
+  padding: 12px 30px;
+  background: linear-gradient(to right, #b62d0f, #f85f06);
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  margin: 20px 0;
+  cursor: pointer;
+}
+
+footer {
+  margin-top: 20px;
+  font-size: 0.8rem;
+  color: #444;
+}
+
+footer a {
+  color: #b62d0f;
+  text-decoration: underline;
+}

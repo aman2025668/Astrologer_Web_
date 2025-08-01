@@ -1,0 +1,93 @@
+.signin-container {
+  min-height: 100vh;
+  background: linear-gradient(to right, #fff1f1, #fdf2f2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.signin-card {
+  background: white;
+  padding: 30px 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+  border: 1px solid #f85f06;
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+}
+
+.signin-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+}
+
+.signin-card span {
+  font-weight: bold;
+  color: #b62d0f;
+}
+
+input[type="email"],
+input[type="password"],
+.password-field input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.password-field {
+  position: relative;
+}
+
+.password-field span {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  cursor: pointer;
+}
+
+.signin-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.9rem;
+  color: #444;
+  margin-bottom: 15px;
+}
+
+.forgot-link {
+  color: #b62d0f;
+  text-decoration: underline;
+}
+
+.continue-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(to right, #b62d0f, #f85f06);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.register-link {
+  font-size: 0.9rem;
+  margin-top: 10px;
+}
+
+footer {
+  margin-top: 30px;
+  text-align: center;
+  font-size: 0.8rem;
+  color: #444;
+}
+
+footer a {
+  color: #b62d0f;
+  text-decoration: underline;
+}
